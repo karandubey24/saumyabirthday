@@ -1,0 +1,275 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday My Love ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background: linear-gradient(135deg,#ffd6ec,#ffe8f3,#f5d9ff);
+text-align:center;
+overflow-x:hidden;
+}
+
+/* title */
+
+h1{
+font-size:60px;
+color:#ff2e78;
+text-shadow:0 0 15px rgba(255,0,120,0.6);
+}
+
+h2{
+color:#7a2c8f;
+}
+
+/* container */
+
+.container{
+padding:30px;
+}
+
+/* romantic message */
+
+.message{
+max-width:750px;
+margin:auto;
+font-size:20px;
+line-height:1.8;
+color:#444;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* photo gallery */
+
+.gallery{
+margin-top:60px;
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.photo{
+width:220px;
+height:220px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:0.4s;
+}
+
+.photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.photo:hover{
+transform:scale(1.1);
+box-shadow:0 15px 40px rgba(255,0,120,0.4);
+}
+
+/* button */
+
+button{
+margin-top:40px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:#ff4f87;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff1c63;
+transform:scale(1.05);
+}
+
+/* surprise */
+
+#surprise{
+display:none;
+margin-top:25px;
+font-size:24px;
+color:#ff2e78;
+animation:fade 2s;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+/* hearts */
+
+.heart{
+position:fixed;
+bottom:-20px;
+color:red;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-110vh);}
+}
+
+/* balloons */
+
+.balloon{
+position:absolute;
+font-size:50px;
+animation:balloonFloat 10s infinite linear;
+}
+
+@keyframes balloonFloat{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-120vh);}
+}
+
+/* sparkle */
+
+.sparkle{
+position:fixed;
+color:#fff;
+font-size:18px;
+animation:sparkle 3s linear infinite;
+}
+
+@keyframes sparkle{
+0%{opacity:0;}
+50%{opacity:1;}
+100%{opacity:0;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy Birthday My Love 🎂❤️</h1>
+
+<h2>The Most Beautiful Person In My Life</h2>
+
+<div class="message">
+
+Today is the most special day because it’s the day the most wonderful girl was born.
+
+Before you came into my life, everything felt normal… but after you, everything became magical.  
+Your smile makes my heart skip a beat, your voice brings peace to my soul, and your presence makes my world brighter.
+
+You are not just someone I love — you are my happiness, my comfort, my inspiration, and my favorite person in the entire world.
+
+Every moment with you feels like a beautiful dream I never want to wake up from.
+
+On your birthday, I just want to remind you how incredibly special you are to me.  
+You deserve endless love, happiness, laughter, and success in life.
+
+I promise to always support you, care for you, protect you, and love you with all my heart.
+
+Happy Birthday to the most amazing girl in the universe.  
+You will always be my princess. 👑❤️
+
+</div>
+
+<h2>Our Beautiful Memories 📸</h2>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="photo1.jpeg">
+</div>
+
+<div class="photo">
+<img src="photo2.jpeg">
+</div>
+
+<div class="photo">
+<img src="photo3.jpeg">
+</div>
+
+<div class="photo">
+<img src="photo4.jpeg">
+</div>
+
+</div>
+
+<button onclick="showLove()">Open Your Birthday Surprise 🎁</button>
+
+<div id="surprise">
+
+💌 I Love You More Than Words Can Ever Explain  
+<br><br>
+You Are My Heart, My Happiness, My Forever ❤️
+
+</div>
+
+</div>
+
+<script>
+
+/* surprise */
+
+function showLove(){
+document.getElementById("surprise").style.display="block";
+}
+
+/* hearts */
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+20)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove()},6000);
+
+},400);
+
+/* balloons */
+
+setInterval(()=>{
+let balloon=document.createElement("div");
+balloon.className="balloon";
+balloon.innerHTML="🎈";
+balloon.style.left=Math.random()*100+"vw";
+document.body.appendChild(balloon);
+
+setTimeout(()=>{balloon.remove()},10000);
+
+},2000);
+
+/* sparkles */
+
+setInterval(()=>{
+let sparkle=document.createElement("div");
+sparkle.className="sparkle";
+sparkle.innerHTML="✨";
+sparkle.style.left=Math.random()*100+"vw";
+sparkle.style.top=Math.random()*100+"vh";
+document.body.appendChild(sparkle);
+
+setTimeout(()=>{sparkle.remove()},3000);
+
+},300);
+
+</script>
+
+</body>
+</html>
+```
